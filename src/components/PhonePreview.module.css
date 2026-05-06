@@ -1,0 +1,191 @@
+.phoneFrame {
+  width: 320px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.platformLabel {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-tertiary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.platformRule {
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--text-tertiary);
+  opacity: 0.7;
+}
+
+.platformDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.dotMoments {
+  background: #07c160;
+}
+
+.dotWecom {
+  background: #3e82f7;
+}
+
+/* ── 手机外壳 ── */
+.device {
+  background: #1a1a24;
+  border-radius: 40px;
+  padding: 12px;
+  box-shadow:
+    var(--shadow-lg),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  position: relative;
+  overflow: hidden;
+}
+
+.device::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 24px;
+  background: #0d0d14;
+  border-radius: 0 0 16px 16px;
+  z-index: 5;
+}
+
+.screen {
+  background: #ffffff;
+  border-radius: 30px;
+  overflow: hidden;
+  min-height: 480px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── 状态栏 ── */
+.statusBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 24px 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #1a1a1a;
+  font-family: var(--font-ui);
+}
+
+.statusTime {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.statusIcons {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  font-size: 11px;
+}
+
+/* ── 朋友圈卡片内容 ── */
+.postContent {
+  padding: 16px 16px 12px;
+  flex: 1;
+}
+
+.postHeader {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  flex-shrink: 0;
+}
+
+.postMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.postName {
+  font-size: 14px;
+  font-weight: 600;
+  color: #576b95;
+  font-family: var(--font-wechat);
+}
+
+.postTime {
+  font-size: 11px;
+  color: #b2b2b2;
+}
+
+/* ── 文本内容区域 ── */
+.textBody {
+  font-family: var(--font-wechat);
+  font-size: 15px;
+  line-height: 1.5;
+  color: #1a1a1a;
+  word-break: break-all;
+  padding-left: 50px;
+  white-space: pre-wrap;
+}
+
+.foldLink {
+  color: #576b95;
+  font-size: 15px;
+  padding-left: 50px;
+  margin-top: 2px;
+  cursor: pointer;
+  font-family: var(--font-wechat);
+}
+
+/* ── 企业微信风格调整 ── */
+.wecomStyle .postName {
+  color: #3e82f7;
+}
+
+.wecomStyle .foldLink {
+  color: #3e82f7;
+}
+
+.wecomStyle .avatar {
+  background: linear-gradient(135deg, #3e82f7, #1a6dff);
+  border-radius: 50%;
+}
+
+/* ── 折叠标记 ── */
+.foldIndicator {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding-left: 50px;
+  margin-top: 8px;
+}
+
+.foldBadge {
+  font-size: 10px;
+  padding: 2px 8px;
+  border-radius: 10px;
+  background: var(--warning-soft);
+  color: var(--warning);
+  font-weight: 600;
+  font-family: var(--font-ui);
+}
